@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Calculator Box */
+.calculator {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    width: 320px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    border: 6px solid #5a67d8;
+}
+
+/* Display */
+#display {
+    width: 100%;
+    height: 60px;
+    font-size: 1.8rem;
+    text-align: right;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 3px solid #764ba2;
+    background: #f3f4f6;
+}
+
+/* Buttons Grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+button {
+    padding: 18px;
+    font-size: 1.2rem;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    background: #edf2f7;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #d6dfff;
+}
+
+/* Special Buttons */
+.clear {
+    background: #ff6b6b;
+    color: white;
+}
+
+.equals {
+    background: #48bb78;
+    color: white;
+    grid-row: span 2;
+}
+
+.dot {
+    background: #ffd166;
+}
+
+/* Operators */
+button:nth-child(2),
+button:nth-child(3),
+button:nth-child(4),
+button:nth-child(8) {
+    background: #5a67d8;
+    color: white;
+}
